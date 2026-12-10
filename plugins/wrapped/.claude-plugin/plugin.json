@@ -1,0 +1,5 @@
+{
+  "name": "wrapped",
+  "description": "Build an animated HTML year-in-review deck of your own Claude Code usage. Reads only your local Claude data; nothing leaves your machine.",
+  "version": "1.0.0"
+}

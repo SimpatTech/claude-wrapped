@@ -36,20 +36,20 @@ Requires Node.js 18 or later. If `node --version` fails, stop and tell the user 
 
    ```json
    {
-     "introLine": "Ten months, one terminal, and a lot of \"let's\".",
-     "clockLabel": "noon peaker",
-     "weekdayHeadline": "Tuesdays are for getting it done.",
-     "seasonsHeadline": "A slow start, then it never let up.",
+     "introLine": "Eleven months, two laptops, and a lot of \"quick question\".",
+     "clockLabel": "afternoon grinder",
+     "weekdayHeadline": "Thursdays are when it all ships.",
+     "seasonsHeadline": "Quiet spring, loud autumn.",
      "seasonsNote": "",
-     "lengthHeadline": "Short, unless it is a paste.",
-     "politeLine": "You ask nicely and then move on.",
-     "opener": { "text": "let's", "count": 399, "line": "One in ten things you said started as a team effort." },
-     "phrases": [["we need to", 122], ["make sure", 103], ["log it", 53]],
-     "firstQuote": { "date": "2026-02-09", "text": "how do I move to a folder" },
-     "latestQuote": { "date": "2026-12-10", "text": "let's build a recap of our year" },
-     "persona": "The Systems Builder",
-     "personaBlurb": "You do a thing once, then turn it into a command so you never do it by hand again.",
-     "sentence": "you started by asking how to change folders and ended by running your whole workflow from one."
+     "lengthHeadline": "You write the whole brief.",
+     "politeLine": "Grateful more often than demanding.",
+     "opener": { "text": "quick question", "count": 212, "line": "It was rarely quick." },
+     "phrases": [["can you check", 140], ["one more thing", 88], ["ship it", 41]],
+     "firstQuote": { "date": "2026-01-14", "text": "what does this error mean" },
+     "latestQuote": { "date": "2026-12-08", "text": "run the full suite and open the pull request" },
+     "persona": "The Detective",
+     "personaBlurb": "Debugging led your genres, your longest session ran 300 turns, and you asked 900 questions along the way.",
+     "sentence": "you started by asking what an error meant and ended by having the whole fix shipped for you."
    }
    ```
 
